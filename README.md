@@ -1,10 +1,10 @@
 # RandomSlot
 
-Petite application Windows (AutoHotkey v2) qui choisit une case au hasard après chaque clic droit. Pratique pour mélanger des blocs dans Minecraft.
+Petite application Windows (AutoHotkey) qui choisit une case au hasard après chaque clic droit. Pratique pour mélanger des blocs dans Minecraft ou autres.
 
 ## Utilisation
-1. Installer [AutoHotkey v2](https://www.autohotkey.com/) et double-cliquer sur `RandomSlot.ahk`.
-2. Cocher les cases (1 à 9) à utiliser.
+1. Télécharger et double-cliquer sur `RandomSlot.exe`.
+2. Cocher les cases que vous souhaiter utiliser.
 3. Appuyer sur **F8** (ou le bouton) pour activer ou désactiver.
 
 Sur une case non cochée (lit, nourriture…), le clic droit ne change rien.
